@@ -1,0 +1,6 @@
+{
+  "name": "Retention Radar",
+  "description": "AI-powered customer churn risk dashboard analyzing account telemetry, warning signs, and proactive retention actions.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
